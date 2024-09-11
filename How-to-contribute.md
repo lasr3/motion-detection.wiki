@@ -12,13 +12,13 @@ If you find any bugs or have suggestions for improvements, please open an issue 
 
 2. Create a new branch for your feature or bugfix:
 
-git checkout -b feature-name
+```git checkout -b issue-xxx```
 
 3. Make your changes and commit them with clear and concise messages.
 
 4. Push your changes to your forked repository:
 
-git push origin feature-name
+```git push origin issue-xxx```
 
 5. Open a pull request on the original repository.
 
@@ -30,7 +30,7 @@ Please ensure your code follows the project's coding standards. We use pylint fo
 
 Before submitting your pull request, make sure all tests pass. You can run the tests using:
 
-pylint $(git ls-files '*.py') --generated-members=cv2
+```pylint $(git ls-files '*.py') --generated-members=cv2```
 
 ## Documentation
 
