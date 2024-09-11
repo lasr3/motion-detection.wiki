@@ -50,5 +50,7 @@ You can adjust the following parameters in the script ```motion_detection.py```:
 4. If the change is significant (based on contour area), a video is recorded.
 5. The video is saved in AVI format with a timestamp in the filename.
 
+---
+
 ## License
 This project is licensed under the MIT License. See the LICENSE file for more details.
